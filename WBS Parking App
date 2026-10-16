@@ -12,7 +12,7 @@
 
 #### 1.1.5 Logout
 
-The number of users and operators is managed by the system.System manages number of users and operators.
+## 1.2 User Management
 
 #### 1.2.1 Add User
 
@@ -77,6 +77,26 @@ The number of users and operators is managed by the system.System manages number
 ##### 1.4.3.3 Confirm Payment
 
 ##### 1.4.3.4 View Payment History
+
+### 1.4.4 Vehicle Management
+
+##### 1.4.4.1 Add Vehicle (License Plate, Make, Model, Color)
+
+##### 1.4.4.2 Edit Vehicle Details
+
+##### 1.4.4.3 Remove Vehicle
+
+##### 1.4.4.4 Set Default Vehicle for Reservations
+
+### 1.4.5 Customer Support & Issues
+
+#### 1.4.5 Customer Support & Issues (New Sub-section)
+
+#### 1.4.5.1 Report Parking Issue (e.g., space occupied, gate stuck)
+
+#### 1.4.5.2 View Support Tickets
+
+#### 1.4.5.3 Request Refund / Cancellation
 
 ### 1.5 Reporting
 
