@@ -11,3 +11,4 @@
 | **R-08** | People | Subcontracted hardware installers or software auditors fail quality standards | Medium | Medium | **Medium** | Include strict SLA benchmarks and penalty clauses in contractor agreements; perform randomized quality spot-checks. | Operations Manager |
 | **R-09** | People | Shortage of certified electricians and network technicians for field deployment | Medium | High | **High** | Partner with specialized regional IoT installation vendors instead of relying on individual local contractors. | Operations Manager |
 | **R-10** | People | Vandalism or physical tampering with sensors and roadside gateways | High | Medium | **High** | Embed sensors flush with asphalt, use tamper-proof mounting bolts, and install visual security warnings or camera monitoring. | Field Logistics Lead |
+ 
