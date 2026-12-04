@@ -90,7 +90,7 @@ Non-functional requirements describe how well the system should work.
 5. Compatibility: The application shall work on supported smartphones, tablets, and computers using common web browsers.
 
    
-    All in one care use cases
+    All in one care use cases 
    
 UC-01 Create Account Patient User creates a new CareConnect account.
 
