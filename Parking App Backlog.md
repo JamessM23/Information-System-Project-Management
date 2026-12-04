@@ -12,7 +12,7 @@ PBI-104 : As a user/operator, I want to be prompted for a second factor of authe
 
  
  1.2 UI for Operator and User
-
+ 
  
 PBI-201 (User UI): Interactive Map & Search View for parking near you, parking rates and real time availability pins.
 
